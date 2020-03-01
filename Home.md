@@ -2,6 +2,6 @@ Welcome to the Wiki for the `MATSim code examples`.
 
 These pages are intended to be a _link between_ the high level discussion of the Multi-Agent Transport Simulation (MATSim) toolkit that you will find in the [MATSim book and user guide](https://matsim.org/content/matsim-book-and-users-guide), and the implementation details you will find in the code and associated _Javadoc_ itself. 
 
-If you have questions or are looking for answers, have a look [here](https://github.com/matsim-org/matsim-code-examples/issues).
+If you have questions or are looking for answers, have a look [here](https://matsim.org/faq).
 
-- The old Confluence Wiki site Q&A is [archived here.](https://github.com/matsim-org/matsim-code-examples/wiki/Archive-of-Confluence-Q&A-Site)
+The old Confluence Wiki site Q&A is [archived here.](https://github.com/matsim-org/matsim-code-examples/wiki/Archive-of-Confluence-Q&A-Site)

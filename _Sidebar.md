@@ -7,5 +7,6 @@
 #### Examples 
 
 #### Specific contributions
-* [`freight`](https://github.com/matsim-org/matsim-code-examples/wiki/Freight)
-* [`public transport`](pt)
+* [freight](Freight)
+* [public transport](pt)
+* [profiler](profiler)
