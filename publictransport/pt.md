@@ -20,7 +20,7 @@ In the following, those topics are described in more details. At the end of this
 you find some example files that you can directly use to run a public transport simulation.
 
 ### Network
-Each link has a list of available transport modes. If no modes are specified, the 
+Each link has a list of available (network) modes. If no modes are specified, the 
 simulation assumes that only "car" is allowed on such links. For public transport, you can
 add links with modes="train" or modes="bus", for example. It is also possible that links 
 support more than one transport mode, e.g. modes="car,bus".
@@ -159,7 +159,7 @@ If you want the agents to perform mode choice, add the mode choice replanning mo
       <param name="Module_*" value="ChangeLegMode" />
     </module>
 
-[Depending on your version of the code, this may be "ChangeTripMode" instead.  And if you are using the config v2 format, the syntax is somewhat different.]
+(<mark>Depending on your version of the code, this may be "ChangeTripMode" instead.  And if you are using the config v2 format, the syntax is somewhat different.</mark>)
 
 This replanning module needs additional configuration:
 
@@ -167,7 +167,9 @@ This replanning module needs additional configuration:
       <param name="modes" value="car,pt" />
     </module>
 
-[Depending on your version of the code, this may be "changeMode" instead.]
+(<mark>Depending on your version of the code, this may be "changeMode" instead.</mark>)
+
+The modes here are passenger modes.  These are the modes that can be used in the plans file; they have little to do with the "network modes" used elsewhere in this document.
 
 Last but not least, you have to specify the paths to the additional pt-related input files:
 
@@ -177,6 +179,8 @@ Last but not least, you have to specify the paths to the additional pt-related i
       <param name="transitModes" value="pt" />
       <param name="useTransit" value="true" />
     </module>
+
+The modes here are again passenger modes, i.e. the modes that can be used in the plans file to trigger that public transit will be used. 
 
 ### Demand / Population
 
@@ -209,15 +213,25 @@ The following steps allow you to run the provided example simulation:
 
 - Download the latest MATSim release
 - Unzip the release
-- Create a directory with the name "pt-tutorial" within the release-directory. The 
-directory "pt-tutorial" should be on the same level as the "matsim-0.x.0.jar" or the 
-"libs" directory included in the release.
-- Download the tutorial files and store them all inside the "pt-tutorial" directory
-- start a simulation with:
+- Download the "pt-tutorial" files to anywhere on your file system.
+- Start the MATSim GUI by double-clicking the Jar-file in the MATSim release.
+- Select as config file `pt-tutorial/config.xml` in the downloaded pt tutorial.
+- Run.
+- Visualize in VIA.
 
-      java -Xmx512m -cp matsim-0.8.0.jar org.matsim.run.Controler pt-tutorial/config.xml
+[comment]: <> (- Create a directory with the name "pt-tutorial" within the release-directory. The )
 
-- output will be generated into output/pt-tutorial, so make sure the output-directory exists (create it if missing) and is empty.
+[comment]: <> (directory "pt-tutorial" should be on the same level as the "matsim-*.jar" or the )
+
+[comment]: <> ("libs" directory included in the release.)
+
+[comment]: <> (- Download the tutorial files and store them all inside the "pt-tutorial" directory)
+
+[comment]: <> (- start a simulation with:)
+
+[comment]: <> (      java -Xmx512m -cp matsim-*jar org.matsim.run.Controler pt-tutorial/config.xml)
+
+[comment]: <> (- output will be generated into output/pt-tutorial, so make sure the output-directory exists &#40;create it if missing&#41; and is empty.)
 
 
 
@@ -233,12 +247,17 @@ fails validation.
 
 ### Running the Transit Schedule Validator
 
-Currently, it's only possible to run the Transit Schedule Validator from the command line.
+The Transit Schedule Validator can easiest be run from the MATSim GUI, see "Tools" in the top bar.  It will ask for the necessary input file.
 
-To run the validator, you need to start MATSim on the console with the following arguments:
+[comment]: <> (Currently, it's only possible to run the Transit Schedule Validator from the command line.)
 
-    java -Xmx500m -cp matsim-0.8.0.jar org.matsim.pt.utils.TransitScheduleValidator path/to/myTransitSchedule.xml path/to/myNetwork.xml
-    
+[comment]: <> (To run the validator, you need to start MATSim on the console with the following arguments:)
+
+[comment]: <> (```)
+
+[comment]: <> (    java -Xmx500m -cp matsim-*.jar org.matsim.pt.utils.TransitScheduleValidator path/to/myTransitSchedule.xml path/to/myNetwork.xml)
+
+[comment]: <> (```    )
 The network file is optional, but strongly recommended, as more checks can be run if the network is given.
 
 After the validator ran, it will either output a message stating that the schedule appears
