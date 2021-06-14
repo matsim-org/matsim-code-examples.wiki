@@ -159,7 +159,7 @@ If you want the agents to perform mode choice, add the mode choice replanning mo
       <param name="Module_*" value="ChangeLegMode" />
     </module>
 
-(<mark>Depending on your version of the code, this may be "ChangeTripMode" instead.  And if you are using the config v2 format, the syntax is somewhat different.</mark>)
+(!!--<mark>Depending on your version of the code, this may be "ChangeTripMode" instead.  And if you are using the config v2 format, the syntax is somewhat different.</mark>--!!)
 
 This replanning module needs additional configuration:
 
@@ -167,7 +167,7 @@ This replanning module needs additional configuration:
       <param name="modes" value="car,pt" />
     </module>
 
-(<mark>Depending on your version of the code, this may be "changeMode" instead.</mark>)
+(!!--<mark>Depending on your version of the code, this may be "changeMode" instead.</mark>--!!)
 
 The modes here are passenger modes.  These are the modes that can be used in the plans file; they have little to do with the "network modes" used elsewhere in this document.
 
