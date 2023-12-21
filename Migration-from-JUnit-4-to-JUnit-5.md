@@ -30,9 +30,17 @@ to your `pom.xml`. Note that we import the `vintage` package here, such that the
 
 2. Manual step: change the `@Rule` annoation of `MatsimTestUtils` to `@RegisterExtension` be IntelliJ text replacement. Don't forget to replace the old import by the new one. 
 
-3. Switch the Assertions from JUnit 4 to JUnit 5 by using this recipe: https://docs.openrewrite.org/recipes/java/testing/junit5/asserttoassertions
+3. Switch the Assertions from JUnit 4 to JUnit 5 by using this recipe:
+```
+mvn -U org.openrewrite.maven:rewrite-maven-plugin:run -Drewrite.recipeArtifactCoordinates=org.openrewrite.recipe:rewrite-testing-frameworks:RELEASE -Drewrite.activeRecipes=org.openrewrite.java.testing.junit5.AssertToAssertions
+```
+Source: https://docs.openrewrite.org/recipes/java/testing/junit5/asserttoassertions
 
-4. Switch the `@Test` annotations from JUnit 4 to Junit 5 by using this recipe: https://docs.openrewrite.org/recipes/java/testing/junit5/updatetestannotation
+4. Switch the `@Test` annotations from JUnit 4 to Junit 5 by using this recipe: 
+```
+mvn -U org.openrewrite.maven:rewrite-maven-plugin:run -Drewrite.recipeArtifactCoordinates=org.openrewrite.recipe:rewrite-testing-frameworks:RELEASE -Drewrite.activeRecipes=org.openrewrite.java.testing.junit5.UpdateTestAnnotation
+```
+Source: https://docs.openrewrite.org/recipes/java/testing/junit5/updatetestannotation
 
 5. Switch from `@RunWith(Parameterized.class)` to `ParameterizedTest` manually. Repeat the follwing steps for each class which is parameterized:
     - Delete the `RunWith` class annotation
@@ -42,7 +50,13 @@ to your `pom.xml`. Note that we import the `vintage` package here, such that the
     - For each parameterized test change the `@Test` annotation to `@ParameterizedTest` and `@MethodSource(<yourParametersMethod>)`. Note that you could also use `@ValueSource` or `@EnumSource` if you only have a few parameters.
     - Resolve other issues such that maven build works.
 
-6. Clean up old JUnit 4 imports by using this recipe: https://docs.openrewrite.org/recipes/java/testing/junit5/cleanupjunitimports. This recipe doesn't find all junit 4 imports. The imports for parameterized test can be found by hand via `import\s+org\.junit\b(?!\.jupiter\b)` in IntelliJ (switch on RegEx). Delete them by hand.
+6. Clean up old JUnit 4 imports by using this recipe: 
+```
+mvn -U org.openrewrite.maven:rewrite-maven-plugin:run -Drewrite.recipeArtifactCoordinates=org.openrewrite.recipe:rewrite-testing-frameworks:RELEASE -Drewrite.activeRecipes=org.openrewrite.java.testing.junit5.CleanupJUnitImports
+```
+Source: https://docs.openrewrite.org/recipes/java/testing/junit5/cleanupjunitimports. 
+
+This recipe doesn't find all junit 4 imports. The imports for parameterized test can be found by hand via `import\s+org\.junit\b(?!\.jupiter\b)` in IntelliJ (switch on RegEx). Delete them by hand.
 
 7. Delete the import of the vintage package. 
 
