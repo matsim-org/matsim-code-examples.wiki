@@ -43,12 +43,12 @@ filled (see Figure 2). Colored nodes (effectively copies of existing nodes) are 
 offset near their original nodes, as are colored links (see Figure 3).
 
 <figure style="background:white; padding: 1rem; color:black">
-<img src="turnrestrictions_base.png" title="Figure 1: Network used for examples">
+<img src="turn-restrictions/turnrestrictions_base.png" title="Figure 1: Network used for examples">
 <figcaption>Figure 1: Network used for examples</figcaption>
 </figure>
 
 <figure style="background:white; padding: 1rem; color:black">
-<img src="turnrestrictions_legend.png" title="Figure 2: Network elements used in examples">
+<img src="turn-restrictions/turnrestrictions_legend.png" title="Figure 2: Network elements used in examples">
 <figcaption>Figure 2: Network elements used in examples</figcaption>
 </figure>
 
@@ -86,14 +86,14 @@ Given a single starting link with one or more turn restrictions:
 ### Example of a single turn restriction
 
 <figure style="background:white; padding: 1rem; color:black">
-<img src="turnrestrictions_example1.png" title="Figure 3: Example of applying a single turn restriction">
+<img src="turn-restrictions/turnrestrictions_example1.png" title="Figure 3: Example of applying a single turn restriction">
 <figcaption>Figure 3: Example of applying a single turn restriction</figcaption>
 </figure>
 
 ### Example of multiple turn restrictions on a single starting link
 
 <figure style="background:white; padding: 1rem; color:black">
-<img src="turnrestrictions_example2.png" title="Figure 4: Example of applying two turn restrictions">
+<img src="turn-restrictions/turnrestrictions_example2.png" title="Figure 4: Example of applying two turn restrictions">
 <figcaption>Figure 4: Example of applying two turn restrictions starting on the same link</figcaption>
 </figure>
 
@@ -143,14 +143,14 @@ in a network and handle all links with an attribute `disallowedNextLinks`):
 ### Example of two overlapping turn restrictions
 
 <figure style="background:white; padding: 1rem; color:black">
-<img src="turnrestrictions_example3_base.png" title="Figure 5: Example of applying turn restrictions from two starting links">
+<img src="turn-restrictions/turnrestrictions_example3_base.png" title="Figure 5: Example of applying turn restrictions from two starting links">
 <figcaption>Figure 5: Example of applying turn restrictions from two starting links</figcaption>
 </figure>
 
 Applying the green turn restrictions first, then the red:
 
 <figure style="background:white; padding: 1rem; color:black">
-<img src="turnrestrictions_example3_greenfirst.png" title="Figure 6: Applying the green turn restrictions first">
+<img src="turn-restrictions/turnrestrictions_example3_greenfirst.png" title="Figure 6: Applying the green turn restrictions first">
 <figcaption>Figure 6: Applying the green turn restrictions first</figcaption>
 </figure>
 
@@ -159,7 +159,7 @@ Applying the red turn restrictions first, then the green. Note how
 a part of the red sub-graph becomes inaccessible.
 
 <figure style="background:white; padding: 1rem; color:black">
-<img src="turnrestrictions_example3_redfirst.png" title="Figure 7: Applying the red turn restrictions first">
+<img src="turn-restrictions/turnrestrictions_example3_redfirst.png" title="Figure 7: Applying the red turn restrictions first">
 <figcaption>Figure 7: Applying the red turn restrictions first</figcaption>
 </figure>
 
@@ -168,7 +168,7 @@ With different turn restrictions, first applying the red restriction and second
 the green restriction, shows how the optimization mentioned in step 6 works:
 
 <figure style="background:white; padding: 1rem; color:black">
-<img src="turnrestrictions_example4.png" title="Figure 8: Optimization when applying a turn restriction to a colored link.">
+<img src="turn-restrictions/turnrestrictions_example4.png" title="Figure 8: Optimization when applying a turn restriction to a colored link.">
 <figcaption>Figure 8: Optimization when applying a turn restriction to a colored link leading to a non-colored node</figcaption>
 </figure>
 
@@ -202,7 +202,7 @@ but adds complexity when creating the routing-graph.
 ### Example of two overlapping turn restrictions with re-using a subgraph
 
 <figure style="background:white; padding: 1rem; color:black">
-<img src="imgs/turnrestrictions_example3_redfirstAlt.png" title="Figure 8: Applying the red turn restrictions first, re-using a sub-graph">
+<img src="turn-restrictions/turnrestrictions_example3_redfirstAlt.png" title="Figure 8: Applying the red turn restrictions first, re-using a sub-graph">
 <figcaption>Figure 8: Applying the red turn restrictions first, re-using a sub-graph</figcaption>
 </figure>
 
