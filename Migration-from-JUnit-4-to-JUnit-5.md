@@ -28,7 +28,11 @@ Original PR including some discussion on the switch can be found here: https://g
 ```
 to your `pom.xml`. Note that we import the `vintage` package here, such that the old junit 4 code still compiles.  
 
-2. Manual step: change the `@Rule` annoation of `MatsimTestUtils` to `@RegisterExtension` be IntelliJ text replacement. Don't forget to replace the old import by the new one. 
+2. Manual step: change some annotations be IntelliJ text replacement. 
+* `@Rule` annotation of `MatsimTestUtils` to `@RegisterExtension` 
+* `@Before` to `@BeforeEach` --> see [https://www.baeldung.com/junit-5-migration#1-annotations](https://www.baeldung.com/junit-5-migration#1-annotations)
+Please note: There might be other annotations that were not changed by the scripts in the following steps
+Don't forget to replace the old import(s) by the new one(s) accordingly, e.g. to `import org.junit.jupiter.api.extension.RegisterExtension;` and `import org.junit.jupiter.api.BeforeEach;`.
 
 3. Switch the Assertions from JUnit 4 to JUnit 5 by using this recipe:
 ```
