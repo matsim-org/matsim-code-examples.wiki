@@ -62,7 +62,19 @@ Source: https://docs.openrewrite.org/recipes/java/testing/junit5/cleanupjunitimp
 
 This recipe doesn't find all junit 4 imports. The imports for parameterized test can be found by hand via `import\s+org\.junit\b(?!\.jupiter\b)` in IntelliJ (switch on RegEx). Delete them by hand.
 
-7. Delete the import of the vintage package. 
+7. Delete the import of the vintage package. If you have MATSim as a parent project in our pom, please also remove the `version` from the other two dependencies. This gets inherited from the parent project. In this case the following should now be part of your pom:
+```
+<dependency>
+    <groupId>org.junit.jupiter</groupId>
+    <artifactId>junit-jupiter-engine</artifactId>
+    <scope>test</scope>
+</dependency>
+<dependency>
+    <groupId>org.junit.jupiter</groupId>
+    <artifactId>junit-jupiter</artifactId>
+    <scope>test</scope>
+</dependency>
+```
 
 8. Check if everything compiles and fix errors by hand.
 
