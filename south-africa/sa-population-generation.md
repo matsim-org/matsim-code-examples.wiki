@@ -351,28 +351,28 @@ Here is an example of two households in the City of Cape Town.
 
 <pre>
 <code>
-   <household id="4">
-      <members>
-         <personId refId="15"/>
-         <personId refId="16"/>
-         <personId refId="17"/>
-         <personId refId="18"/>
-         <personId refId="19"/>
-      </members>
-      <income currency="ZAR" period="year">
+   &lt;household id=&quot;4&quot;&gt;
+      &lt;members&gt;
+         &lt;personId refId=&quot;15&quot;/&gt;
+         &lt;personId refId=&quot;16&quot;/&gt;
+         &lt;personId refId=&quot;17&quot;/&gt;
+         &lt;personId refId=&quot;18&quot;/&gt;
+         &lt;personId refId=&quot;19&quot;/&gt;
+      &lt;/members&gt;
+      &lt;income currency=&quot;ZAR&quot; period=&quot;year&quot;&gt;
          38400.0
-      </income>
-   </household>
-   <household id="5">
-      <members>
-         <personId refId="20"/>
-         <personId refId="21"/>
-         <personId refId="22"/>
-      </members>
-      <income currency="ZAR" period="year">
+      &lt;/income&gt;
+   &lt;/household&gt;
+   &lt;household id=&quot;5&quot;&gt;
+      &lt;members&gt;
+         &lt;personId refId=&quot;20&quot;/&gt;
+         &lt;personId refId=&quot;21&quot;/&gt;
+         &lt;personId refId=&quot;22&quot;/&gt;
+      &lt;/members&gt;
+      &lt;income currency=&quot;ZAR&quot; period=&quot;year&quot;&gt;
          153600.0
-      </income>
-   </household>
+      &lt;/income&gt;
+   &lt;/household&gt;
 </code>
 </pre>
 
@@ -386,16 +386,16 @@ Here is an example for the two households mentioned above.
 
 <pre>
 <code>
-   <object id="4">
-      <attribute name="homeCoord" class="org.matsim.core.utils.geometry.CoordImpl">(-497194.98;-3725230.62)</attribute>
-      <attribute name="housingType" class="java.lang.String">House</attribute>
-      <attribute name="mainDwellingType" class="java.lang.String">SemiDetachedHouse</attribute>
-   </object>
-   <object id="5">
-      <attribute name="homeCoord" class="org.matsim.core.utils.geometry.CoordImpl">(-496950.18;-3726413.24)</attribute>
-      <attribute name="housingType" class="java.lang.String">House</attribute>
-      <attribute name="mainDwellingType" class="java.lang.String">Apartment</attribute>
-   </object>
+   &lt;object id=&quot;4&quot;&gt;
+      &lt;attribute name=&quot;homeCoord&quot; class=&quot;org.matsim.core.utils.geometry.CoordImpl&quot;&gt;(-497194.98;-3725230.62)&lt;/attribute&gt;
+      &lt;attribute name=&quot;housingType&quot; class=&quot;java.lang.String&quot;&gt;House&lt;/attribute&gt;
+      &lt;attribute name=&quot;mainDwellingType&quot; class=&quot;java.lang.String&quot;&gt;SemiDetachedHouse&lt;/attribute&gt;
+   &lt;/object&gt;
+   &lt;object id=&quot;5&quot;&gt;
+      &lt;attribute name=&quot;homeCoord&quot; class=&quot;org.matsim.core.utils.geometry.CoordImpl&quot;&gt;(-496950.18;-3726413.24)&lt;/attribute&gt;
+      &lt;attribute name=&quot;housingType&quot; class=&quot;java.lang.String&quot;&gt;House&lt;/attribute&gt;
+      &lt;attribute name=&quot;mainDwellingType&quot; class=&quot;java.lang.String&quot;&gt;Apartment&lt;/attribute&gt;
+   &lt;/object&gt;
 </code></pre>
 
 The first household with its 5 members lives in a semi-detached house, while the second with its 3 members lives in an apartment. 
@@ -406,31 +406,31 @@ Here is an example of the first household given above.
 
 <pre>
 <code>
-   <person id="15" sex="m" age="39" employed="no">
-      <plan selected="yes">
-         <act type="home" x="-497194.9773584504" y="-3725230.624663724" />
-      </plan>
-   </person>
-   <person id="16" sex="f" age="35" employed="yes">
-      <plan selected="yes">
-         <act type="home" x="-497194.9773584504" y="-3725230.624663724" />
-      </plan>
-   </person>
-   <person id="17" sex="m" age="17" employed="no">
-      <plan selected="yes">
-         <act type="home" x="-497194.9773584504" y="-3725230.624663724" />
-      </plan>
-   </person>
-   <person id="18" sex="f" age="6" employed="no">
-      <plan selected="yes">
-         <act type="home" x="-497194.9773584504" y="-3725230.624663724" />
-      </plan>
-   </person>
-   <person id="19" sex="m" age="4" employed="no">
-      <plan selected="yes">
-      <act type="home" x="-497194.9773584504" y="-3725230.624663724" />
-      </plan>
-   </person>
+   &lt;person id=&quot;15&quot; sex=&quot;m&quot; age=&quot;39&quot; employed=&quot;no&quot;&gt;
+      &lt;plan selected=&quot;yes&quot;&gt;
+         &lt;act type=&quot;home&quot; x=&quot;-497194.9773584504&quot; y=&quot;-3725230.624663724&quot; /&gt;
+      &lt;/plan&gt;
+   &lt;/person&gt;
+   &lt;person id=&quot;16&quot; sex=&quot;f&quot; age=&quot;35&quot; employed=&quot;yes&quot;&gt;
+      &lt;plan selected=&quot;yes&quot;&gt;
+         &lt;act type=&quot;home&quot; x=&quot;-497194.9773584504&quot; y=&quot;-3725230.624663724&quot; /&gt;
+      &lt;/plan&gt;
+   &lt;/person&gt;
+   &lt;person id=&quot;17&quot; sex=&quot;m&quot; age=&quot;17&quot; employed=&quot;no&quot;&gt;
+      &lt;plan selected=&quot;yes&quot;&gt;
+         &lt;act type=&quot;home&quot; x=&quot;-497194.9773584504&quot; y=&quot;-3725230.624663724&quot; /&gt;
+      &lt;/plan&gt;
+   &lt;/person&gt;
+   &lt;person id=&quot;18&quot; sex=&quot;f&quot; age=&quot;6&quot; employed=&quot;no&quot;&gt;
+      &lt;plan selected=&quot;yes&quot;&gt;
+         &lt;act type=&quot;home&quot; x=&quot;-497194.9773584504&quot; y=&quot;-3725230.624663724&quot; /&gt;
+      &lt;/plan&gt;
+   &lt;/person&gt;
+   &lt;person id=&quot;19&quot; sex=&quot;m&quot; age=&quot;4&quot; employed=&quot;no&quot;&gt;
+      &lt;plan selected=&quot;yes&quot;&gt;
+      &lt;act type=&quot;home&quot; x=&quot;-497194.9773584504&quot; y=&quot;-3725230.624663724&quot; /&gt;
+      &lt;/plan&gt;
+   &lt;/person&gt;
 </code>
 </pre>
 
@@ -441,46 +441,46 @@ The final file, <code>personAttributes.xml.gz</code>, contains additional attri
 
 <pre>
 <code>
-   <object id="15">
-      <attribute name="age" class="java.lang.Integer">39</attribute>
-      <attribute name="gender" class="java.lang.String">Male</attribute>
-      <attribute name="householdId" class="java.lang.String">4</attribute>
-      <attribute name="population" class="java.lang.String">Coloured</attribute>
-      <attribute name="relationship" class="java.lang.String">Head</attribute>
-      <attribute name="school" class="java.lang.String">None</attribute>
-   </object>
-   <object id="16">
-      <attribute name="age" class="java.lang.Integer">35</attribute>
-      <attribute name="gender" class="java.lang.String">Female</attribute>
-      <attribute name="householdId" class="java.lang.String">4</attribute>
-      <attribute name="population" class="java.lang.String">Coloured</attribute>
-      <attribute name="relationship" class="java.lang.String">Partner</attribute>
-      <attribute name="school" class="java.lang.String">None</attribute>
-   </object>
-   <object id="17">
-      <attribute name="age" class="java.lang.Integer">17</attribute>
-      <attribute name="gender" class="java.lang.String">Male</attribute>
-      <attribute name="householdId" class="java.lang.String">4</attribute>
-      <attribute name="population" class="java.lang.String">Coloured</attribute>
-      <attribute name="relationship" class="java.lang.String">Child</attribute>
-      <attribute name="school" class="java.lang.String">School</attribute>
-   </object>
-   <object id="18">
-      <attribute name="age" class="java.lang.Integer">6</attribute>
-      <attribute name="gender" class="java.lang.String">Female</attribute>
-      <attribute name="householdId" class="java.lang.String">4</attribute>
-      <attribute name="population" class="java.lang.String">Coloured</attribute>
-      <attribute name="relationship" class="java.lang.String">Child</attribute>
-      <attribute name="school" class="java.lang.String">School</attribute>
-   </object>
-   <object id="19">
-      <attribute name="age" class="java.lang.Integer">4</attribute>
-      <attribute name="gender" class="java.lang.String">Male</attribute>
-      <attribute name="householdId" class="java.lang.String">4</attribute>
-      <attribute name="population" class="java.lang.String">Coloured</attribute>
-      <attribute name="relationship" class="java.lang.String">Child</attribute>
-      <attribute name="school" class="java.lang.String">NotApplicable</attribute>
-   </object>
+   &lt;object id=&quot;15&quot;&gt;
+      &lt;attribute name=&quot;age&quot; class=&quot;java.lang.Integer&quot;&gt;39&lt;/attribute&gt;
+      &lt;attribute name=&quot;gender&quot; class=&quot;java.lang.String&quot;&gt;Male&lt;/attribute&gt;
+      &lt;attribute name=&quot;householdId&quot; class=&quot;java.lang.String&quot;&gt;4&lt;/attribute&gt;
+      &lt;attribute name=&quot;population&quot; class=&quot;java.lang.String&quot;&gt;Coloured&lt;/attribute&gt;
+      &lt;attribute name=&quot;relationship&quot; class=&quot;java.lang.String&quot;&gt;Head&lt;/attribute&gt;
+      &lt;attribute name=&quot;school&quot; class=&quot;java.lang.String&quot;&gt;None&lt;/attribute&gt;
+   &lt;/object&gt;
+   &lt;object id=&quot;16&quot;&gt;
+      &lt;attribute name=&quot;age&quot; class=&quot;java.lang.Integer&quot;&gt;35&lt;/attribute&gt;
+      &lt;attribute name=&quot;gender&quot; class=&quot;java.lang.String&quot;&gt;Female&lt;/attribute&gt;
+      &lt;attribute name=&quot;householdId&quot; class=&quot;java.lang.String&quot;&gt;4&lt;/attribute&gt;
+      &lt;attribute name=&quot;population&quot; class=&quot;java.lang.String&quot;&gt;Coloured&lt;/attribute&gt;
+      &lt;attribute name=&quot;relationship&quot; class=&quot;java.lang.String&quot;&gt;Partner&lt;/attribute&gt;
+      &lt;attribute name=&quot;school&quot; class=&quot;java.lang.String&quot;&gt;None&lt;/attribute&gt;
+   &lt;/object&gt;
+   &lt;object id=&quot;17&quot;&gt;
+      &lt;attribute name=&quot;age&quot; class=&quot;java.lang.Integer&quot;&gt;17&lt;/attribute&gt;
+      &lt;attribute name=&quot;gender&quot; class=&quot;java.lang.String&quot;&gt;Male&lt;/attribute&gt;
+      &lt;attribute name=&quot;householdId&quot; class=&quot;java.lang.String&quot;&gt;4&lt;/attribute&gt;
+      &lt;attribute name=&quot;population&quot; class=&quot;java.lang.String&quot;&gt;Coloured&lt;/attribute&gt;
+      &lt;attribute name=&quot;relationship&quot; class=&quot;java.lang.String&quot;&gt;Child&lt;/attribute&gt;
+      &lt;attribute name=&quot;school&quot; class=&quot;java.lang.String&quot;&gt;School&lt;/attribute&gt;
+   &lt;/object&gt;
+   &lt;object id=&quot;18&quot;&gt;
+      &lt;attribute name=&quot;age&quot; class=&quot;java.lang.Integer&quot;&gt;6&lt;/attribute&gt;
+      &lt;attribute name=&quot;gender&quot; class=&quot;java.lang.String&quot;&gt;Female&lt;/attribute&gt;
+      &lt;attribute name=&quot;householdId&quot; class=&quot;java.lang.String&quot;&gt;4&lt;/attribute&gt;
+      &lt;attribute name=&quot;population&quot; class=&quot;java.lang.String&quot;&gt;Coloured&lt;/attribute&gt;
+      &lt;attribute name=&quot;relationship&quot; class=&quot;java.lang.String&quot;&gt;Child&lt;/attribute&gt;
+      &lt;attribute name=&quot;school&quot; class=&quot;java.lang.String&quot;&gt;School&lt;/attribute&gt;
+   &lt;/object&gt;
+   &lt;object id=&quot;19&quot;&gt;
+      &lt;attribute name=&quot;age&quot; class=&quot;java.lang.Integer&quot;&gt;4&lt;/attribute&gt;
+      &lt;attribute name=&quot;gender&quot; class=&quot;java.lang.String&quot;&gt;Male&lt;/attribute&gt;
+      &lt;attribute name=&quot;householdId&quot; class=&quot;java.lang.String&quot;&gt;4&lt;/attribute&gt;
+      &lt;attribute name=&quot;population&quot; class=&quot;java.lang.String&quot;&gt;Coloured&lt;/attribute&gt;
+      &lt;attribute name=&quot;relationship&quot; class=&quot;java.lang.String&quot;&gt;Child&lt;/attribute&gt;
+      &lt;attribute name=&quot;school&quot; class=&quot;java.lang.String&quot;&gt;NotApplicable&lt;/attribute&gt;
+   &lt;/object&gt;
 </code>
 </pre>
 
@@ -500,7 +500,7 @@ we generated a national population of commercial vehicles that accounts for 10% 
 A brief video of the resulting population sample is available on <a href="https://www.youtube.com/watch?v=o60A4r6sSsE">YouTube</a>. 
 Here is a static view showing the national extent and intensity of commercial vehicle activities in South Africa.
 
-<img width="500" src="NationalFreight.png">
+<img width="500" src="south-africa/NationalFreight.png">
 
 For each of the nine study areas, we limited the freight subpopulation to those vehicles that conduct at least one activity inside the envelope of the study area.
 
