@@ -16,8 +16,7 @@ For simulating public transport (pt, transit) in MATSim, you need:
 - a file containing the public transport schedule
 - some specific settings in the configuration
 
-In the following, those topics are described in more details. At the end of this tutorial,
-you find some example files that you can directly use to run a public transport simulation.
+In the following, those topics are described in more details. You find some example files here: https://github.com/matsim-org/matsim-libs/tree/main/examples/scenarios/pt-tutorial.
 
 ### Network
 Each link has a list of available (network) modes. If no modes are specified, the 
